@@ -39,3 +39,6 @@ findings.jsonl
 
 # Raw per-run step output (may contain secrets captured by the scans)
 evidence/runs/
+
+# rank_judges.py verdict cache (regenerated per model)
+judge_bench/rank_cache/
